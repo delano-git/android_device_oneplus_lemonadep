@@ -486,4 +486,8 @@
         <item>124</item>  <!-- <item>sensorRadius</item> -->
     </integer-array>
 
+    <bool name="config_hasAlertSlider">true</bool>
+
+    <integer name="config_alertSliderLocation">1</integer>
+
 </resources>
