@@ -13,6 +13,8 @@ $(call inherit-product, device/oneplus/lemonadep/device.mk)
 
 $(call inherit-product, vendor/yaap/config/common_full_phone.mk)
 
+TARGET_BUILD_GAPPS := true
+
 PRODUCT_NAME := yaap_lemonadep
 PRODUCT_DEVICE := lemonadep
 PRODUCT_MANUFACTURER := OnePlus
